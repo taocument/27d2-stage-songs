@@ -39,6 +39,29 @@
     els.btnToggleAll.textContent = allOpen ? "▲ 全部收合" : "▼ 全部展開";
   }
 
+  function renderLyricsHtml(item) {
+    const headerHtml = (item.headerLines || [])
+      .map((line) => `<div>${escapeHtml(line)}</div>`)
+      .join("");
+    const sectionsHtml = (item.sections || [])
+      .map(
+        (sec) => `
+          <div class="lyrics-section">
+            <div class="section-num">${escapeHtml(sec.num)}</div>
+            <div class="section-lines">
+              ${sec.lines.map((l) => `<p class="lyric-line">${escapeHtml(l)}</p>`).join("")}
+            </div>
+          </div>
+        `
+      )
+      .join("");
+
+    return `
+      ${headerHtml ? `<div class="lyrics-header">${headerHtml}</div>` : ""}
+      ${sectionsHtml}
+    `;
+  }
+
   function render() {
     const q = state.query.trim().toLowerCase();
     const visibleSongs = STAGE_SONGS.filter(
@@ -94,7 +117,7 @@
                 </button>
               </div>
             </div>
-            <div class="lyrics-panel ${isOpen ? "" : "hidden"}">${escapeHtml(item.lyrics)}</div>
+            <div class="lyrics-panel ${isOpen ? "" : "hidden"}">${renderLyricsHtml(item)}</div>
           </article>
         `;
       })

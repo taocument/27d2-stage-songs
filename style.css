@@ -481,7 +481,41 @@ body {
   font-size: 0.96rem;
   line-height: 1.85;
   color: var(--ink);
-  white-space: pre-wrap;
+}
+
+.lyrics-header {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border-soft);
+  font-weight: 700;
+  color: var(--gold-dark);
+  line-height: 1.65;
+}
+
+.lyrics-section {
+  display: grid;
+  grid-template-columns: 3.1em 1fr;
+  align-items: start;
+  margin-bottom: 12px;
+}
+
+.lyrics-section:last-child {
+  margin-bottom: 0;
+}
+
+.section-num {
+  font-weight: 800;
+  color: var(--vermilion);
+  white-space: nowrap;
+}
+
+.section-lines {
+  min-width: 0;
+}
+
+.lyric-line {
+  margin: 0;
+  line-height: 1.85;
 }
 
 .lyrics-panel.hidden {
