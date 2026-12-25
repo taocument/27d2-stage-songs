@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>27D2 舞台善歌｜純文字歌詞本</title>
+  <meta name="description" content="27D2 舞台帶動曲目純文字歌詞查詢，收錄《快樂歌》、《當我們同在一起》、《大團結（團結力量大）》共 3 首，支援大字閱讀模式、一鍵複製與關鍵字搜尋。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Utility Bar -->
+    <nav class="top-bar" aria-label="頁面工具列">
+      <div class="channel-link">
+        <span class="dot-seal" aria-hidden="true">善</span>
+        27D2 舞台曲目｜純歌詞本
+      </div>
+      <div class="top-actions">
+        <button id="btnToggleAll" class="btn-outline" type="button" aria-pressed="true" title="全部展開或收合歌詞">
+          ▲ 全部收合
+        </button>
+        <button id="btnFontSize" class="btn-outline" type="button" aria-pressed="false" title="切換標準／大字閱讀模式">
+          Aa 大字模式
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="hero-badge">27D2 舞台曲目 · 晨曦激勵版</div>
+      <h1 class="hero-title">27D2 舞台善歌歌詞</h1>
+      <p class="hero-subtitle">
+        收錄《快樂歌》、《當我們同在一起》、《大團結（調寄：團結力量大）》共 3 首激勵士氣曲目，專注<strong>純文字歌詞閱讀</strong>、副歌提示與一鍵複製。
+      </p>
+      <div class="hero-divider" aria-hidden="true">
+        <span></span><i></i><span></span>
+      </div>
+    </header>
+
+    <!-- Summary KPI Strip -->
+    <section class="kpi-strip" aria-label="統計摘要">
+      <div class="kpi-card">
+        <span class="kpi-label">收錄曲目</span>
+        <strong class="kpi-value accent">3 首</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">總段落數</span>
+        <strong class="kpi-value">10 段</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">曲風主題</span>
+        <strong class="kpi-value">歡喜・團結</strong>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">內容形式</span>
+        <strong class="kpi-value">純文字歌詞</strong>
+      </div>
+    </section>
+
+    <!-- Controls: Song Tabs + Search -->
+    <section class="controls" aria-label="搜尋與曲目切換區">
+      <div class="mode-tabs mode-tabs-4" role="tablist" aria-label="曲目快速切換">
+        <button class="mode-tab active" data-tab="ALL" role="tab" aria-selected="true" type="button">
+          全部 3 首
+        </button>
+        <button class="mode-tab" data-tab="01" role="tab" aria-selected="false" type="button">
+          01 快樂歌
+        </button>
+        <button class="mode-tab" data-tab="02" role="tab" aria-selected="false" type="button">
+          02 當我們同在一起
+        </button>
+        <button class="mode-tab" data-tab="03" role="tab" aria-selected="false" type="button">
+          03 大團結
+        </button>
+      </div>
+
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="搜尋歌名、調寄、仙佛聖號或歌詞內文（例如：犧牲奉獻、笑嘻嘻、工程師）…"
+            aria-label="搜尋歌曲或歌詞"
+          />
+          <button id="btnClearSearch" class="clear-btn hidden" type="button" aria-label="清除搜尋">✕</button>
+        </div>
+      </div>
+
+      <div class="result-meta">
+        <span id="resultCount">顯示 3 首曲目 · 共 10 段歌詞</span>
+      </div>
+    </section>
+
+    <!-- Song List -->
+    <main id="songList" class="ranking-list" aria-live="polite"></main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>27D2 舞台善歌純歌詞本 · 依原歌本逐字校對定稿</p>
+      <p class="footer-note">提示：可點擊右上角「Aa 大字模式」放大字體，或點各曲目「複製歌詞」快速貼上使用。</p>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
