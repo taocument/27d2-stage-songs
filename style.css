@@ -494,7 +494,7 @@ body {
 
 .lyrics-section {
   display: grid;
-  grid-template-columns: 1.55em 1fr;
+  grid-template-columns: 1.35em 1fr;
   align-items: start;
   margin-bottom: 12px;
 }
@@ -546,6 +546,9 @@ body {
 
 /* Responsive */
 @media (max-width: 680px) {
+  .page-shell {
+    padding: 14px 8px 40px;
+  }
   .kpi-strip {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -556,7 +559,11 @@ body {
   .song-card {
     grid-template-columns: 40px 1fr;
     gap: 10px;
-    padding: 12px;
+    padding: 10px;
+  }
+  .lyrics-panel {
+    padding: 10px;
+    font-size: min(0.96rem, 4.9vw);
   }
   .song-actions {
     grid-column: 1 / -1;
